@@ -1,35 +1,34 @@
 {
-  "mes_ref": "2027-01",
+  "mes_ref": "2027-02",
   "perguntas": [
     {
-      "texto": "Vai ter folga ou férias em janeiro? Se sim, de que dia a que dia, e quando voltam as encomendas?",
+      "texto": "No Carnaval (6 a 9 de fevereiro de 2027), vai funcionar normalmente ou terá folga/horário especial de retirada?",
       "tipo": "lista",
       "opcoes": [
-        "Atendo normalmente em janeiro",
-        "Folga só de 1 a 3/1",
-        "Férias coletivas (informar datas)"
+        "Atendo normalmente no Carnaval",
+        "Folga no Carnaval (informar datas)",
+        "Só encomendas agendadas antes"
       ]
     },
     {
-      "texto": "Algum preço do cardápio muda em 2027? Se mudar, quais itens e os valores novos.",
+      "texto": "Quer lançar algum combo ou edição especial para o Carnaval ou volta às aulas em fevereiro (ex.: caixa festa, mini cookies para viagem)? Nome, descrição e preço.",
       "tipo": "texto"
     },
     {
-      "texto": "Tem novidade ou sabor novo para lançar em janeiro (algo de verão, por exemplo)? Nome, descrição e preço.",
+      "texto": "Algum preço do cardápio de 2027 mudou ou vai mudar em fevereiro? Se sim, quais itens e os novos valores.",
       "tipo": "texto"
     },
     {
-      "texto": "Quer abrir vagas para novos parceiros (cafés, padarias, mercados) em janeiro? Quantas e para quais regiões?",
+      "texto": "Vai abrir vagas para novos parceiros (cafés, padarias, mercados) ou kits corporativos em fevereiro? Quantas vagas e regiões?",
       "tipo": "texto"
     },
     {
-      "texto": "Já tem fotos novas para o banco? Todas as fotos de brownie já saíram no feed, e de Natal não chegou nenhuma nova.",
+      "texto": "Conseguiu subir fotos novas no Drive (principalmente de brownies 110g, pão de mel, bombom de brownie ou docinhos)?",
       "tipo": "lista",
       "opcoes": [
-        "Sim, coloquei no Drive (brownies)",
-        "Sim, coloquei no Drive (produtos de Natal, para o ano que vem)",
-        "Vou fotografar em janeiro",
-        "Ainda não"
+        "Sim, já subi no Drive",
+        "Vou fotografar nesta semana",
+        "Ainda não, usar o banco atual"
       ]
     }
   ]
